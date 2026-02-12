@@ -1,0 +1,11 @@
+# AWS Orphaned Snapshots Detector - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# AWS SDK for Python
+boto3>=1.26.0,<2.0.0
+
+# Optional development dependencies (uncomment as needed):
+# pylint>=2.15.0        # Code linting
+# black>=23.0.0         # Code formatting
+# pytest>=7.2.0         # Testing framework
+# moto>=4.0.0           # AWS service mocking for tests
